@@ -1,4 +1,4 @@
-import ProfileForm from "./components/profile_form";
+import ProfileForm from "./components/ProfileForm-2";
 
 function App() {
   return <ProfileForm />;
